@@ -1,16 +1,16 @@
 {
-  "name": "zenith",
-  "displayName": "Zenith",
-  "version": "0.1.3",
+  "name": "mukapi",
+  "displayName": "Mukapi",
+  "version": "0.2.0",
   "description": "Ask Claude about the Google Ads accounts your agency or team manages: overviews, campaigns, keywords and search terms, audits and what to do next, as cards. Read-only.",
   "author": {
-    "name": "Zima Media",
-    "url": "https://zenith.ly"
+    "name": "Mukapi",
+    "url": "https://mukapi.com"
   },
-  "homepage": "https://zenith.ly",
-  "repository": "https://github.com/zimamedia/zenith-claude",
+  "homepage": "https://mukapi.com",
+  "repository": "https://github.com/zimamedia/mukapi-claude",
   "license": "MIT",
-  "privacyPolicyUrl": "https://zenith.ly/privacy/",
+  "privacyPolicyUrl": "https://mukapi.com/privacy/",
   "keywords": [
     "google-ads",
     "ppc",

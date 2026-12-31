@@ -1,24 +1,24 @@
 {
-  "name": "zenith",
+  "name": "mukapi",
   "owner": {
-    "name": "Zima Media",
-    "url": "https://zenith.ly"
+    "name": "Mukapi",
+    "url": "https://mukapi.com"
   },
   "metadata": {
-    "description": "Zima Media's plugins for Claude."
+    "description": "Mukapi's plugins for Claude."
   },
   "plugins": [
     {
-      "name": "zenith",
+      "name": "mukapi",
       "source": "./",
       "description": "Ask Claude about the Google Ads accounts your agency or team manages: overviews, campaigns, keywords and search terms, audits and what to do next, as cards. Read-only.",
-      "version": "0.1.3",
+      "version": "0.2.0",
       "author": {
-        "name": "Zima Media",
-        "url": "https://zenith.ly"
+        "name": "Mukapi",
+        "url": "https://mukapi.com"
       },
-      "homepage": "https://zenith.ly",
-      "repository": "https://github.com/zimamedia/zenith-claude",
+      "homepage": "https://mukapi.com",
+      "repository": "https://github.com/zimamedia/mukapi-claude",
       "license": "MIT",
       "keywords": ["google-ads", "ppc", "advertising", "marketing", "reporting", "gaql"]
     }

@@ -1,11 +1,11 @@
 ---
 name: google-ads-audit
-description: Audit a Google Ads account through Zenith and turn what it finds into a prioritized plan. Use when someone asks to audit an account, find wasted spend, or asks what is wrong with, or what to fix first in, a Google Ads account connected to Zenith.
+description: Audit a Google Ads account through Mukapi and turn what it finds into a prioritized plan. Use when someone asks to audit an account, find wasted spend, or asks what is wrong with, or what to fix first in, a Google Ads account connected to Mukapi.
 ---
 
-# Audit a Google Ads account with Zenith
+# Audit a Google Ads account with Mukapi
 
-Zenith's tools read Google Ads and never change it. Every recommendation here is something the person does in Google Ads themselves, so never say a change was made, applied or scheduled.
+Mukapi's tools read Google Ads and never change it. Every recommendation here is something the person does in Google Ads themselves, so never say a change was made, applied or scheduled.
 
 ## 1. Pick the account
 
@@ -13,7 +13,7 @@ Call `list_accounts`. Use the exact `customer_id` it returns, never one you gues
 
 - One account: use it.
 - Several, and the person named one: match the name. If the name fits more than one account, or none, ask which.
-- None: say that no Google Ads account is connected yet and that one can be added in Zenith, under Access. Stop there.
+- None: say that no Google Ads account is connected yet and that one can be added in Mukapi, under Access. Stop there.
 
 ## 2. Settle the goal and the period
 

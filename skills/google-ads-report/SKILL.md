@@ -1,11 +1,11 @@
 ---
 name: google-ads-report
-description: Write a client-ready Google Ads performance report from Zenith's data, covering a period against the one before, what drove the change, campaigns to watch and next steps. Use for weekly or monthly reports, client updates, or "how did the account do" questions about Google Ads accounts connected to Zenith, for one account or several.
+description: Write a client-ready Google Ads performance report from Mukapi's data, covering a period against the one before, what drove the change, campaigns to watch and next steps. Use for weekly or monthly reports, client updates, or "how did the account do" questions about Google Ads accounts connected to Mukapi, for one account or several.
 ---
 
-# Report on Google Ads performance with Zenith
+# Report on Google Ads performance with Mukapi
 
-Zenith reads Google Ads and never changes it. The report describes what happened and recommends; it never says a change was made.
+Mukapi reads Google Ads and never changes it. The report describes what happened and recommends; it never says a change was made.
 
 ## 1. Accounts and period
 
@@ -37,7 +37,7 @@ Each of these draws its own card. Don't pass their results to `render_data_table
 - **What changed and why:** tie each large change to the campaigns behind it.
 - **Campaigns to watch:** the top performers and the underperformers, each with one line on why.
 - **Next steps:** two to four recommendations, each marked as a recommendation, with the evidence behind it.
-- **About this report:** the period, the account, "Google Ads data read through Zenith", and that nothing in the account was changed.
+- **About this report:** the period, the account, "Google Ads data read through Mukapi", and that nothing in the account was changed.
 
 For several accounts, open with one table of all of them (spend, conversions, cost per conversion and ROAS, each with its change), then a short section for each account.
 
