@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "mukapi": {
+    "zenith": {
       "type": "http",
       "url": "https://mcp.mukapi.com/mcp"
     }

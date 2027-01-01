@@ -1,7 +1,7 @@
 {
-  "name": "mukapi",
+  "name": "zenith",
   "displayName": "Mukapi",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Ask Claude about the Google Ads accounts your agency or team manages: overviews, campaigns, keywords and search terms, audits and what to do next, as cards. Read-only.",
   "author": {
     "name": "Mukapi",
