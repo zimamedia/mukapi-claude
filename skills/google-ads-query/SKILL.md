@@ -1,9 +1,9 @@
 ---
 name: google-ads-query
-description: Answer Google Ads questions that Zenith's ready-made analyses don't cover by writing a Google Ads Query Language (GAQL) query, running it with Zenith's execute_gaql tool and showing the rows as a table. Use for top search terms, ad group or ad performance, device, location or day-of-week breakdowns, conversion actions, or any other custom report on a Google Ads account connected to Zenith.
+description: Answer Google Ads questions that Mukapi's ready-made analyses don't cover by writing a Google Ads Query Language (GAQL) query, running it with Mukapi's execute_gaql tool and showing the rows as a table. Use for top search terms, ad group or ad performance, device, location or day-of-week breakdowns, conversion actions, or any other custom report on a Google Ads account connected to Mukapi.
 ---
 
-# Custom Google Ads reports with GAQL and Zenith
+# Custom Google Ads reports with GAQL and Mukapi
 
 ## First, check for a ready-made analysis
 
@@ -24,7 +24,7 @@ Write a query for everything else.
 1. `list_accounts`: pick the account and use its exact `customer_id`.
 2. Write the query (below). When unsure of a field, look it up before running the query.
 3. `execute_gaql` with `query` and `customer_id`. It returns the rows under `data`: one object per row, keyed by the fields selected, spelled as in the query.
-4. `render_data_table` with the rows exactly as returned, a short `title`, and the same `customer_id`. Zenith gives the figures their units (money in the account's currency, rates as percentages) and names the account on the card. A table holds at most 500 rows.
+4. `render_data_table` with the rows exactly as returned, a short `title`, and the same `customer_id`. Mukapi gives the figures their units (money in the account's currency, rates as percentages) and names the account on the card. A table holds at most 500 rows.
 5. Answer the question in a few sentences. Don't list every row: the table shows them.
 
 ## Writing GAQL
